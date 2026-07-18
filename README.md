@@ -36,28 +36,3 @@ The compiled mod will be located in:
 ```
 build/libs/
 ```
-
-
-## Credits
-
-SCP Foundation content is created by the many authors of the SCP Wiki.
-
-Original content can be found at:
-
-https://scpwiki.com
-
-See `CREDITS.md` for additional attributions where applicable.
-
-## License
-
-This project is licensed under the Creative Commons Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0).
-
-This project contains and is derived from SCP Foundation content, which is licensed under CC BY-SA 3.0.
-
-SCP Foundation:
-https://scpwiki.com
-
-License:
-https://creativecommons.org/licenses/by-sa/3.0/
-
-Copyright (c) 2026 SCPML Contributors
