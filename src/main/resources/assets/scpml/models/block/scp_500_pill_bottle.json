@@ -1,4 +1,39 @@
 {
-  "parent": "block/cube_all",
-  "textures": { "all": "scpml:item/scp_500_pill_bottle" }
+	"format_version": "1.9.0",
+	"credit": "Made with Blockbench",
+	"ambientocclusion": false,
+	"gui_light": "side",
+	"parent": "block/block",
+	"textures": {
+		"0": "scpml:block/scp_500_pill_bottle",
+		"particle": "scpml:block/scp_500_pill_bottle"
+	},
+	"elements": [
+		{
+			"name": "bottle",
+			"from": [7, 0, 7],
+			"to": [9, 3, 9],
+			"faces": {
+				"north": {"uv": [0, 0, 2, 3], "texture": "#0"},
+				"east": {"uv": [2, 0, 4, 3], "texture": "#0"},
+				"south": {"uv": [0, 3, 2, 6], "texture": "#0"},
+				"west": {"uv": [2, 3, 4, 6], "texture": "#0"},
+				"up": {"uv": [6, 2, 4, 0], "texture": "#0"},
+				"down": {"uv": [6, 2, 4, 4], "texture": "#0"}
+			}
+		},
+		{
+			"name": "cap",
+			"from": [6.85, 3, 6.85],
+			"to": [9.15, 3.75, 9.15],
+			"faces": {
+				"north": {"uv": [9.1, 5.25, 11.4, 6], "texture": "#0"},
+				"east": {"uv": [9.1, 4.25, 11.4, 5], "texture": "#0"},
+				"south": {"uv": [9.1, 6.25, 11.4, 7], "texture": "#0"},
+				"west": {"uv": [8.85, 1.25, 11.15, 2], "texture": "#0"},
+				"up": {"uv": [9.1, 7.85, 11.4, 10.15], "texture": "#0"},
+				"down": {"uv": [9.1, 2.1, 11.4, 4.4], "texture": "#0"}
+			}
+		}
+	]
 }

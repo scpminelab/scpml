@@ -16,7 +16,7 @@ import net.minecraft.world.inventory.ContainerLevelAccess;
 import dev.fpml.scpml.registry.ModBlocks;
 
 public class PillBottleMenu extends AbstractContainerMenu {
-    public static final int SLOT_COUNT = 27;
+    public static final int SLOT_COUNT = 15;
     private final ContainerLevelAccess access;
 
     public PillBottleMenu(int containerId, Inventory playerInventory) {
@@ -33,10 +33,17 @@ public class PillBottleMenu extends AbstractContainerMenu {
         super(ModMenus.PILL_BOTTLE_MENU.get(), containerId);
         this.access = access;
 
-        for (int row = 0; row < 3; row++) {
-            for (int col = 0; col < 9; col++) {
-                int index = col + row * 9;
-                this.addSlot(new SlotItemHandler(pillInventory, index, 8 + col * 18, 18 + row * 18) {
+        int startX = 61;
+        int startY = 22;
+
+        for (int row = 0; row < 5; row++) {
+            for (int col = 0; col < 3; col++) {
+                this.addSlot(new SlotItemHandler(
+                    pillInventory,
+                    row * 3 + col,
+                    startX + col * 19,
+                    startY + row * 19
+                ) {
                     @Override
                     public boolean mayPlace(ItemStack stack) {
                         return stack.is(ModItems.SCP_500.get());
@@ -47,11 +54,22 @@ public class PillBottleMenu extends AbstractContainerMenu {
 
         for (int row = 0; row < 3; row++) {
             for (int col = 0; col < 9; col++) {
-                this.addSlot(new Slot(playerInventory, col + row * 9 + 9, 8 + col * 18, 85 + row * 18));
+                this.addSlot(new Slot(
+                    playerInventory,
+                    col + row * 9 + 9,
+                    8 + col * 18,
+                    133 + row * 18
+                ));
             }
         }
+
         for (int col = 0; col < 9; col++) {
-            this.addSlot(new Slot(playerInventory, col, 8 + col * 18, 143));
+            this.addSlot(new Slot(
+                playerInventory,
+                col,
+                8 + col * 18,
+                191
+            ));
         }
     }
 

@@ -21,7 +21,7 @@ import dev.fpml.scpml.registry.ModBlocks;
 
 
 public class PillBottleItem extends Item {
-    public static final int SLOT_COUNT = 27;
+    public static final int SLOT_COUNT = 15;
 
     public PillBottleItem(Properties props) {
         super(props);
