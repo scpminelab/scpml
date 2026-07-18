@@ -1,0 +1,17 @@
+package dev.fpml.scpml.registry;
+
+import dev.fpml.scpml.ScpMod;
+import dev.fpml.scpml.blockentity.PillBottleBlockEntity;
+import net.minecraft.core.registries.Registries;
+import net.minecraft.world.level.block.entity.BlockEntityType;
+import net.neoforged.neoforge.registries.DeferredHolder;
+import net.neoforged.neoforge.registries.DeferredRegister;
+
+public class ModBlockEntities {
+    public static final DeferredRegister<BlockEntityType<?>> BLOCK_ENTITIES =
+        DeferredRegister.create(Registries.BLOCK_ENTITY_TYPE, ScpMod.MODID);
+
+    public static final DeferredHolder<BlockEntityType<?>, BlockEntityType<PillBottleBlockEntity>> PILL_BOTTLE_BLOCK_ENTITY =
+        BLOCK_ENTITIES.register("scp_500_pill_bottle",
+            () -> BlockEntityType.Builder.of(PillBottleBlockEntity::new, ModBlocks.PILL_BOTTLE_BLOCK.get()).build(null));
+}

@@ -1,0 +1,252 @@
+Initialized native services in: /home/fairy/.gradle/native
+Initialized jansi services in: /home/fairy/.gradle/native
+The client will now receive all logging from the daemon (pid: 71040). The daemon log file: /home/fairy/.gradle/daemon/9.2.1/daemon-71040.out.log
+Starting 17th build in daemon [uptime: 1 hrs 25 mins 9.282 secs, performance: 100%, GC rate: 0.00/s, heap usage: 0% of 1 GiB]
+Using 4 worker leases.
+Operational build model parameters: {requiresToolingModels=false, parallelProjectExecution=true, configureOnDemand=false, configurationCache=true, configurationCacheParallelStore=false, configurationCacheParallelLoad=true, isolatedProjects=false, parallelProjectConfiguration=false, intermediateModelCache=false, parallelToolingApiActions=true, invalidateCoupledProjects=false, modelAsProjectDependency=false, resilientModelBuilding=false}
+Encryption key source: default Gradle keystore (pkcs12)
+Calculating task graph as no cached configuration is available for tasks: clean compileJava
+Now considering [/home/fairy/projects/scp-mod] as hierarchies to watch
+Watching the file system is configured to be enabled if available
+File system watching is active
+Starting Build
+Resolved plugin [id: 'org.gradle.toolchains.foojay-resolver-convention', version: '1.0.0']
+Settings evaluated using settings file '/home/fairy/projects/scp-mod/settings.gradle'.
+Using local directory build cache for the root build (location = /home/fairy/.gradle/caches/build-cache-1, remove unused entries = after 7 days).
+Projects loaded. Root project using build file '/home/fairy/projects/scp-mod/build.gradle'.
+Included projects: [root project 'scp-mod']
+
+> Configure project :
+Evaluating root project 'scp-mod' using build file '/home/fairy/projects/scp-mod/build.gradle'.
+Resolved plugin [id: 'java-library']
+Resolved plugin [id: 'maven-publish']
+Resolved plugin [id: 'net.neoforged.gradle.userdev', version: '7.1.38']
+All projects evaluated.
+Task name matched 'clean'
+Task name matched 'compileJava'
+Selected primary task 'clean' from project :
+Selected primary task 'compileJava' from project :
+Tasks to be executed: [task ':clean', task ':neoFormListLibraries', task ':cacheVersionManifest1.21.1', task ':cacheVersionExecutableClient1.21.1', task ':cacheVersionExecutableServer1.21.1', task ':cacheVersionExtractedServer1.21.1', task ':cacheVersionMappingsClient1.21.1', task ':create1.21.1ClientExtraJar', task ':selectRawArtifactNg_dummy_ng.net.minecraft_client_1.21.1_client-extra', task ':neoFormListTransformLibraries', task ':neoFormStripClient', task ':neoFormStripServer', task ':neoFormMerge', task ':neoFormMergeMappings', task ':neoFormRename', task ':neoFormDecompile', task ':neoFormInject', task ':neoFormPatch', task ':neoFormPatchUserDev', task ':neoFormTransformSource', task ':neoFormRecompile', task ':supplyRawJarForneoFormJoined1.21.1-20240808.144430', task ':selectRawArtifactNg_dummy_ng.net.neoforged_neoforge_21.1.238', task ':compileJava']
+Tasks that were excluded: []
+Received event for unknown watch descriptor 5284
+Received event for unknown watch descriptor 5404
+Received event for unknown watch descriptor 5435
+Using local directory build cache for the root build (location = /home/fairy/.gradle/caches/build-cache-1, remove unused entries = after 7 days).
+Ignoring listeners of task graph ready event, as this build (:) has already executed work.
+Resolve mutations for :clean (Thread[#684,Execution worker,5,main]) started.
+destroyer locations for task group 0 (Thread[#685,Execution worker Thread 2,5,main]) started.
+:clean (Thread[#684,Execution worker,5,main]) started.
+Resolve mutations for :neoFormListLibraries (Thread[#685,Execution worker Thread 2,5,main]) started.
+Resolve mutations for :cacheVersionManifest1.21.1 (Thread[#683,included builds,5,main]) started.
+:cacheVersionManifest1.21.1 (Thread[#683,included builds,5,main]) started.
+
+> Task :cacheVersionManifest1.21.1 UP-TO-DATE
+Build cache key for task ':cacheVersionManifest1.21.1' is fbad56c2035cc79c9b2b767b97895bf1
+Skipping task ':cacheVersionManifest1.21.1' as it is up-to-date.
+Resolve mutations for :cacheVersionExecutableClient1.21.1 (Thread[#683,included builds,5,main]) started.
+:cacheVersionExecutableClient1.21.1 (Thread[#683,included builds,5,main]) started.
+Resolve mutations for :cacheVersionExecutableServer1.21.1 (Thread[#685,Execution worker Thread 2,5,main]) started.
+:cacheVersionExecutableServer1.21.1 (Thread[#685,Execution worker Thread 2,5,main]) started.
+Resolve mutations for :cacheVersionMappingsClient1.21.1 (Thread[#686,Execution worker Thread 3,5,main]) started.
+:cacheVersionMappingsClient1.21.1 (Thread[#686,Execution worker Thread 3,5,main]) started.
+
+> Task :cacheVersionExecutableServer1.21.1 UP-TO-DATE
+Build cache key for task ':cacheVersionExecutableServer1.21.1' is c64ddde883b04241a3e444b6f0f78702
+Skipping task ':cacheVersionExecutableServer1.21.1' as it is up-to-date.
+Resolve mutations for :cacheVersionExtractedServer1.21.1 (Thread[#685,Execution worker Thread 2,5,main]) started.
+
+> Task :cacheVersionMappingsClient1.21.1 UP-TO-DATE
+Build cache key for task ':cacheVersionMappingsClient1.21.1' is aac14afc36fed83429ca3d14c26f55d9
+Skipping task ':cacheVersionMappingsClient1.21.1' as it is up-to-date.
+Resolve mutations for :neoFormMergeMappings (Thread[#686,Execution worker Thread 3,5,main]) started.
+:cacheVersionExtractedServer1.21.1 (Thread[#685,Execution worker Thread 2,5,main]) started.
+
+> Task :cacheVersionExecutableClient1.21.1 UP-TO-DATE
+Build cache key for task ':cacheVersionExecutableClient1.21.1' is 5ca5dde4d9f0461eb133578638002842
+Skipping task ':cacheVersionExecutableClient1.21.1' as it is up-to-date.
+Resolve mutations for :neoFormStripClient (Thread[#683,included builds,5,main]) started.
+
+> Task :cacheVersionExtractedServer1.21.1 UP-TO-DATE
+Build cache key for task ':cacheVersionExtractedServer1.21.1' is d7874c28a9c74b17c30f8c72d7794d3e
+Skipping task ':cacheVersionExtractedServer1.21.1' as it is up-to-date.
+Resolve mutations for :create1.21.1ClientExtraJar (Thread[#685,Execution worker Thread 2,5,main]) started.
+Resolve mutations for :neoFormStripServer (Thread[#683,included builds,5,main]) started.
+
+> Task :clean
+Caching disabled for task ':clean' because:
+  Deletion cannot be cached
+Task ':clean' is not up-to-date because:
+  Task has not declared any outputs despite executing actions.
+:neoFormListLibraries (Thread[#683,included builds,5,main]) started.
+:neoFormStripClient (Thread[#685,Execution worker Thread 2,5,main]) started.
+:create1.21.1ClientExtraJar (Thread[#686,Execution worker Thread 3,5,main]) started.
+:neoFormStripServer (Thread[#684,Execution worker,5,main]) started.
+
+> Task :create1.21.1ClientExtraJar FROM-CACHE
+Build cache key for task ':create1.21.1ClientExtraJar' is 0602a878840f29e95e8514cce7c57ab6
+Task ':create1.21.1ClientExtraJar' is not up-to-date because:
+  Output property 'output' file /home/fairy/projects/scp-mod/build/jars/extra/client/1.21.1/client-extra.jar has been removed.
+Loaded cache entry for task ':create1.21.1ClientExtraJar' with cache key 0602a878840f29e95e8514cce7c57ab6
+Resolve mutations for :selectRawArtifactNg_dummy_ng.net.minecraft_client_1.21.1_client-extra (Thread[#686,Execution worker Thread 3,5,main]) started.
+:selectRawArtifactNg_dummy_ng.net.minecraft_client_1.21.1_client-extra (Thread[#686,Execution worker Thread 3,5,main]) started.
+
+> Task :selectRawArtifactNg_dummy_ng.net.minecraft_client_1.21.1_client-extra UP-TO-DATE
+Caching disabled for task ':selectRawArtifactNg_dummy_ng.net.minecraft_client_1.21.1_client-extra' because:
+  a simple file-copy is not worthwhile to cache
+Skipping task ':selectRawArtifactNg_dummy_ng.net.minecraft_client_1.21.1_client-extra' as it is up-to-date.
+Resolve mutations for :neoFormListTransformLibraries (Thread[#686,Execution worker Thread 3,5,main]) started.
+:neoFormMergeMappings (Thread[#686,Execution worker Thread 3,5,main]) started.
+
+> Task :neoFormStripServer FROM-CACHE
+Build cache key for task ':neoFormStripServer' is 7a02d6fd5f32d240413732b4abfbe461
+Task ':neoFormStripServer' is not up-to-date because:
+  Output property 'output' file /home/fairy/projects/scp-mod/build/neoForm/neoFormJoined1.21.1-20240808.144430/steps/stripServer/outputs.jar has been removed.
+Loaded cache entry for task ':neoFormStripServer' with cache key 7a02d6fd5f32d240413732b4abfbe461
+
+> Task :neoFormMergeMappings FROM-CACHE
+Build cache key for task ':neoFormMergeMappings' is b07b1eebffce1ee29af53ec05cf198db
+Task ':neoFormMergeMappings' is not up-to-date because:
+  Output property 'consoleLogFile' file /home/fairy/projects/scp-mod/build/neoForm/neoFormJoined1.21.1-20240808.144430/steps/mergeMappings/console.log has been removed.
+  Output property 'output' file /home/fairy/projects/scp-mod/build/neoForm/neoFormJoined1.21.1-20240808.144430/steps/mergeMappings/outputs.tsrg has been removed.
+Loaded cache entry for task ':neoFormMergeMappings' with cache key b07b1eebffce1ee29af53ec05cf198db
+
+> Task :neoFormStripClient FROM-CACHE
+Build cache key for task ':neoFormStripClient' is 5deeac4518452665f90fb72e2c3958f8
+Task ':neoFormStripClient' is not up-to-date because:
+  Output property 'output' file /home/fairy/projects/scp-mod/build/neoForm/neoFormJoined1.21.1-20240808.144430/steps/stripClient/outputs.jar has been removed.
+Loaded cache entry for task ':neoFormStripClient' with cache key 5deeac4518452665f90fb72e2c3958f8
+Resolve mutations for :neoFormMerge (Thread[#685,Execution worker Thread 2,5,main]) started.
+:neoFormMerge (Thread[#684,Execution worker,5,main]) started.
+
+> Task :neoFormListLibraries UP-TO-DATE
+Build cache key for task ':neoFormListLibraries' is c90149ae099ae214c27b59b94429c744
+Task ':neoFormListLibraries' is not up-to-date because:
+  Output property 'output' file /home/fairy/projects/scp-mod/build/neoForm/neoFormJoined1.21.1-20240808.144430/steps/listLibraries/libraries.txt has been removed.
+Stored cache entry for task ':neoFormListLibraries' with cache key c90149ae099ae214c27b59b94429c744
+
+> Task :neoFormMerge FROM-CACHE
+Build cache key for task ':neoFormMerge' is 05f06d9914506bc1bb790d5a071bb773
+Task ':neoFormMerge' is not up-to-date because:
+  Output property 'consoleLogFile' file /home/fairy/projects/scp-mod/build/neoForm/neoFormJoined1.21.1-20240808.144430/steps/merge/console.log has been removed.
+  Output property 'output' file /home/fairy/projects/scp-mod/build/neoForm/neoFormJoined1.21.1-20240808.144430/steps/merge/outputs.jar has been removed.
+Loaded cache entry for task ':neoFormMerge' with cache key 05f06d9914506bc1bb790d5a071bb773
+:neoFormListTransformLibraries (Thread[#683,included builds,5,main]) started.
+Resolve mutations for :neoFormRename (Thread[#684,Execution worker,5,main]) started.
+:neoFormRename (Thread[#684,Execution worker,5,main]) started.
+Received event for unknown watch descriptor 5482
+
+> Task :neoFormRename FROM-CACHE
+Build cache key for task ':neoFormRename' is 671143067a9a3c1b632e245b5fba49f9
+Task ':neoFormRename' is not up-to-date because:
+  Output property 'consoleLogFile' file /home/fairy/projects/scp-mod/build/neoForm/neoFormJoined1.21.1-20240808.144430/steps/rename/console.log has been removed.
+  Output property 'output' file /home/fairy/projects/scp-mod/build/neoForm/neoFormJoined1.21.1-20240808.144430/steps/rename/outputs.jar has been removed.
+Loaded cache entry for task ':neoFormRename' with cache key 671143067a9a3c1b632e245b5fba49f9
+
+> Task :neoFormListTransformLibraries
+Build cache key for task ':neoFormListTransformLibraries' is 3225592fd524ecd54be336237f6e68d3
+Task ':neoFormListTransformLibraries' is not up-to-date because:
+  Output property 'output' file /home/fairy/projects/scp-mod/build/neoForm/neoFormJoined1.21.1-20240808.144430/steps/listTransformLibraries/libraries.txt has been removed.
+Stored cache entry for task ':neoFormListTransformLibraries' with cache key 3225592fd524ecd54be336237f6e68d3
+Resolve mutations for :neoFormDecompile (Thread[#684,Execution worker,5,main]) started.
+:neoFormDecompile (Thread[#684,Execution worker,5,main]) started.
+
+> Task :neoFormDecompile FROM-CACHE
+Build cache key for task ':neoFormDecompile' is f20e413b13345c45d88af4821b511754
+Task ':neoFormDecompile' is not up-to-date because:
+  Output property 'consoleLogFile' file /home/fairy/projects/scp-mod/build/neoForm/neoFormJoined1.21.1-20240808.144430/steps/decompile/console.log has been removed.
+  Output property 'output' file /home/fairy/projects/scp-mod/build/neoForm/neoFormJoined1.21.1-20240808.144430/steps/decompile/outputs.jar has been removed.
+Loaded cache entry for task ':neoFormDecompile' with cache key f20e413b13345c45d88af4821b511754
+Resolve mutations for :neoFormInject (Thread[#684,Execution worker,5,main]) started.
+:neoFormInject (Thread[#684,Execution worker,5,main]) started.
+
+> Task :neoFormInject FROM-CACHE
+Build cache key for task ':neoFormInject' is 058c71464ffd3dd0bc47c187f04c2605
+Task ':neoFormInject' is not up-to-date because:
+  Output property 'output' file /home/fairy/projects/scp-mod/build/neoForm/neoFormJoined1.21.1-20240808.144430/steps/inject/outputs.jar has been removed.
+Loaded cache entry for task ':neoFormInject' with cache key 058c71464ffd3dd0bc47c187f04c2605
+Resolve mutations for :neoFormPatch (Thread[#684,Execution worker,5,main]) started.
+:neoFormPatch (Thread[#684,Execution worker,5,main]) started.
+
+> Task :neoFormPatch FROM-CACHE
+Build cache key for task ':neoFormPatch' is c5161b375f223bec15efa1e388005bdd
+Task ':neoFormPatch' is not up-to-date because:
+  Output property 'output' file /home/fairy/projects/scp-mod/build/neoForm/neoFormJoined1.21.1-20240808.144430/steps/patch/outputs.jar has been removed.
+  Output property 'rejectsFile' file /home/fairy/projects/scp-mod/build/neoForm/neoFormJoined1.21.1-20240808.144430/steps/patch/rejects.zip has been removed.
+Loaded cache entry for task ':neoFormPatch' with cache key c5161b375f223bec15efa1e388005bdd
+Resolve mutations for :neoFormPatchUserDev (Thread[#684,Execution worker,5,main]) started.
+:neoFormPatchUserDev (Thread[#684,Execution worker,5,main]) started.
+
+> Task :neoFormPatchUserDev FROM-CACHE
+Build cache key for task ':neoFormPatchUserDev' is e460a6137312695821ffa8f75f1d58fe
+Task ':neoFormPatchUserDev' is not up-to-date because:
+  Output property 'output' file /home/fairy/projects/scp-mod/build/neoForm/neoFormJoined1.21.1-20240808.144430/steps/patchUserDev/outputs.jar has been removed.
+  Output property 'rejectsFile' file /home/fairy/projects/scp-mod/build/neoForm/neoFormJoined1.21.1-20240808.144430/steps/patchUserDev/rejects.zip has been removed.
+Loaded cache entry for task ':neoFormPatchUserDev' with cache key e460a6137312695821ffa8f75f1d58fe
+Resolve mutations for :neoFormTransformSource (Thread[#684,Execution worker,5,main]) started.
+:neoFormTransformSource (Thread[#684,Execution worker,5,main]) started.
+
+> Task :neoFormTransformSource FAILED
+Build cache key for task ':neoFormTransformSource' is a7318a4c2212410271809674a1166c2e
+Task ':neoFormTransformSource' is not up-to-date because:
+  Output property 'consoleLogFile' file /home/fairy/projects/scp-mod/build/neoForm/neoFormJoined1.21.1-20240808.144430/steps/transformSource/console.log has been removed.
+  Output property 'output' file /home/fairy/projects/scp-mod/build/neoForm/neoFormJoined1.21.1-20240808.144430/steps/transformSource/outputs.jar has been removed.
+  Output property 'stubs' file /home/fairy/projects/scp-mod/build/neoForm/neoFormJoined1.21.1-20240808.144430/steps/transformSource/stubs.jar has been removed.
+  and more...
+Starting process 'command '/usr/lib/jvm/java-21-openjdk/bin/java''. Working directory: /home/fairy/projects/scp-mod/build/neoForm/neoFormJoined1.21.1-20240808.144430/steps/transformSource Command: /usr/lib/jvm/java-21-openjdk/bin/java -Dfile.encoding=UTF-8 -Duser.country=US -Duser.language=en -Duser.variant -cp /home/fairy/.gradle/caches/modules-2/files-2.1/net.neoforged.jst/jst-cli-bundle/2.0.1/6c22111132c294caf1103eb62ecf31b89813c015/jst-cli-bundle-2.0.1.jar net.neoforged.jst.cli.Main --enable-accesstransformers --access-transformer /home/fairy/projects/scp-mod/build/tmp/.cache/expanded/zip_6eb9d2ad47cebffef58a7abb96d06297/ats/accesstransformer.cfg --enable-parchment --parchment-mappings /home/fairy/.gradle/caches/modules-2/files-2.1/org.parchmentmc.data/parchment-1.21.1/2024.11.17/2a561d23e368c371b4c578caa21ae0cf9c597392/parchment-1.21.1-2024.11.17.zip --parchment-conflict-prefix=p_ --libraries-list=/home/fairy/projects/scp-mod/build/neoForm/neoFormJoined1.21.1-20240808.144430/steps/listTransformLibraries/libraries.txt --classpath=/home/fairy/.gradle/caches/modules-2/files-2.1/com.github.oshi/oshi-core/6.4.10/b1d8ab82d11d92fd639b56d639f8f46f739dd5fa/oshi-core-6.4.10.jar:/home/fairy/.gradle/caches/modules-2/files-2.1/com.mojang/authlib/6.0.54/de8bc95660e1b2fe8793fd427a7a10dcec5b3ea7/authlib-6.0.54.jar:/home/fairy/.gradle/caches/modules-2/files-2.1/com.mojang/datafixerupper/8.0.16/67d4de6d7f95d89bcf5862995fb854ebaec02a34/datafixerupper-8.0.16.jar:/home/fairy/.gradle/caches/modules-2/files-2.1/com.google.code.gson/gson/2.10.1/b3add478d4382b78ea20b1671390a858002feb6c/gson-2.10.1.jar:/home/fairy/.gradle/caches/modules-2/files-2.1/com.mojang/patchy/2.2.10/da05971b07cbb379d002cf7eaec6a2048211fefc/patchy-2.2.10.jar:/home/fairy/.gradle/caches/modules-2/files-2.1/com.mojang/text2speech/1.17.9/3cad216e3a7f0c19b4b394388bc9ffc446f13b14/text2speech-1.17.9.jar:/home/fairy/.gradle/caches/modules-2/files-2.1/com.google.guava/guava/32.1.2-jre/5e64ec7e056456bef3a4bc4c6fdaef71e8ab6318/guava-32.1.2-jre.jar:/home/fairy/.gradle/caches/modules-2/files-2.1/com.google.guava/failureaccess/1.0.1/1dcf1de382a0bf95a3d8b0849546c88bac1292c9/failureaccess-1.0.1.jar:/home/fairy/.gradle/caches/modules-2/files-2.1/com.ibm.icu/icu4j/73.2/61ad4ef7f9131fcf6d25c34b817f90d6da06c9e9/icu4j-73.2.jar:/home/fairy/.gradle/caches/modules-2/files-2.1/com.mojang/blocklist/1.0.10/5c685c5ffa94c4cd39496c7184c1d122e515ecef/blocklist-1.0.10.jar:/home/fairy/.gradle/caches/modules-2/files-2.1/com.mojang/brigadier/1.3.10/d15b53a14cf20fdcaa98f731af5dda654452c010/brigadier-1.3.10.jar:/home/fairy/.gradle/caches/modules-2/files-2.1/com.mojang/logging/1.2.7/24cb95ffb0e3433fd6e844c04e68009e504ca1c0/logging-1.2.7.jar:/home/fairy/.gradle/caches/modules-2/files-2.1/org.apache.httpcomponents/httpclient/4.5.13/e5f6cae5ca7ecaac1ec2827a9e2d65ae2869cada/httpclient-4.5.13.jar:/home/fairy/.gradle/caches/modules-2/files-2.1/commons-codec/commons-codec/1.16.0/4e3eb3d79888d76b54e28b350915b5dc3919c9de/commons-codec-1.16.0.jar:/home/fairy/.gradle/caches/modules-2/files-2.1/org.apache.commons/commons-compress/1.26.0/659feffdd12280201c8aacb8f7be94f9a883c824/commons-compress-1.26.0.jar:/home/fairy/.gradle/caches/modules-2/files-2.1/commons-io/commons-io/2.15.1/f11560da189ab563a5c8e351941415430e9304ea/commons-io-2.15.1.jar:/home/fairy/.gradle/caches/modules-2/files-2.1/commons-logging/commons-logging/1.2/4bfc12adfe4842bf07b657f0369c4cb522955686/commons-logging-1.2.jar:/home/fairy/.gradle/caches/modules-2/files-2.1/io.netty/netty-handler/4.1.97.Final/abb86c6906bf512bf2b797a41cd7d2e8d3cd7c36/netty-handler-4.1.97.Final.jar:/home/fairy/.gradle/caches/modules-2/files-2.1/io.netty/netty-codec/4.1.97.Final/384ba4d75670befbedb45c4d3b497a93639c206d/netty-codec-4.1.97.Final.jar:/home/fairy/.gradle/caches/modules-2/files-2.1/io.netty/netty-transport-native-epoll/4.1.97.Final/5514744c588190ffda076b35a9b8c9f24946a960/netty-transport-native-epoll-4.1.97.Final-linux-aarch_64.jar:/home/fairy/.gradle/caches/modules-2/files-2.1/io.netty/netty-transport-native-epoll/4.1.97.Final/54188f271e388e7f313aea995e82f58ce2cdb809/netty-transport-native-epoll-4.1.97.Final-linux-x86_64.jar:/home/fairy/.gradle/caches/modules-2/files-2.1/io.netty/netty-transport-classes-epoll/4.1.97.Final/795da37ded759e862457a82d9d92c4d39ce8ecee/netty-transport-classes-epoll-4.1.97.Final.jar:/home/fairy/.gradle/caches/modules-2/files-2.1/io.netty/netty-transport-native-unix-common/4.1.97.Final/d469d84265ab70095b01b40886cabdd433b6e664/netty-transport-native-unix-common-4.1.97.Final.jar:/home/fairy/.gradle/caches/modules-2/files-2.1/io.netty/netty-transport/4.1.97.Final/f37380d23c9bb079bc702910833b2fd532c9abd0/netty-transport-4.1.97.Final.jar:/home/fairy/.gradle/caches/modules-2/files-2.1/io.netty/netty-buffer/4.1.97.Final/f8f3d8644afa5e6e1a40a3a6aeb9d9aa970ecb4f/netty-buffer-4.1.97.Final.jar:/home/fairy/.gradle/caches/modules-2/files-2.1/io.netty/netty-resolver/4.1.97.Final/cec8348108dc76c47cf87c669d514be52c922144/netty-resolver-4.1.97.Final.jar:/home/fairy/.gradle/caches/modules-2/files-2.1/io.netty/netty-common/4.1.97.Final/7cceacaf11df8dc63f23d0fb58e9d4640fc88404/netty-common-4.1.97.Final.jar:/home/fairy/.gradle/caches/modules-2/files-2.1/it.unimi.dsi/fastutil/8.5.12/c24946d46824bd528054bface3231d2ecb7e95e8/fastutil-8.5.12.jar:/home/fairy/.gradle/caches/modules-2/files-2.1/net.java.dev.jna/jna-platform/5.14.0/28934d48aed814f11e4c584da55c49fa7032b31b/jna-platform-5.14.0.jar:/home/fairy/.gradle/caches/modules-2/files-2.1/ca.weblite/java-objc-bridge/1.1/1227f9e0666314f9de41477e3ec277e542ed7f7b/java-objc-bridge-1.1.jar:/home/fairy/.gradle/caches/modules-2/files-2.1/net.java.dev.jna/jna/5.14.0/67bf3eaea4f0718cb376a181a629e5f88fa1c9dd/jna-5.14.0.jar:/home/fairy/.gradle/caches/modules-2/files-2.1/net.neoforged/mergetool/2.0.3/1275202cbbb248f49345cf6787ce299afd9a02fb/mergetool-2.0.3-api.jar:/home/fairy/.gradle/caches/modules-2/files-2.1/net.sf.jopt-simple/jopt-simple/5.0.4/4fdac2fbe92dfad86aa6e9301736f6b4342a3f5c/jopt-simple-5.0.4.jar:/home/fairy/.gradle/caches/modules-2/files-2.1/org.apache.commons/commons-lang3/3.14.0/1ed471194b02f2c6cb734a0cd6f6f107c673afae/commons-lang3-3.14.0.jar:/home/fairy/.gradle/caches/modules-2/files-2.1/org.apache.httpcomponents/httpcore/4.4.16/51cf043c87253c9f58b539c9f7e44c8894223850/httpcore-4.4.16.jar:/home/fairy/.gradle/caches/modules-2/files-2.1/org.apache.logging.log4j/log4j-slf4j2-impl/2.22.1/d7e6693c2606cb7e7335047d7bb96dec52db5665/log4j-slf4j2-impl-2.22.1.jar:/home/fairy/.gradle/caches/modules-2/files-2.1/org.apache.logging.log4j/log4j-core/2.22.1/7183a25510a02ad00cc6a95d3b3d2a7d3c5a8dc4/log4j-core-2.22.1.jar:/home/fairy/.gradle/caches/modules-2/files-2.1/org.apache.logging.log4j/log4j-api/2.22.1/bea6fede6328fabafd7e68363161a7ea6605abd1/log4j-api-2.22.1.jar:/home/fairy/.gradle/caches/modules-2/files-2.1/org.jcraft/jorbis/0.0.17/8872d22b293e8f5d7d56ff92be966e6dc28ebdc6/jorbis-0.0.17.jar:/home/fairy/.gradle/caches/modules-2/files-2.1/org.joml/joml/1.10.5/22566d58af70ad3d72308bab63b8339906deb649/joml-1.10.5.jar:/home/fairy/.gradle/caches/modules-2/files-2.1/org.lwjgl/lwjgl-freetype/3.3.3/a0db6c84a8becc8ca05f9dbfa985edc348a824c7/lwjgl-freetype-3.3.3.jar:/home/fairy/.gradle/caches/modules-2/files-2.1/org.lwjgl/lwjgl-freetype/3.3.3/149070a5480900347071b7074779531f25a6e3dc/lwjgl-freetype-3.3.3-natives-linux.jar:/home/fairy/.gradle/caches/modules-2/files-2.1/org.lwjgl/lwjgl-glfw/3.3.3/efa1eb78c5ccd840e9f329717109b5e892d72f8e/lwjgl-glfw-3.3.3.jar:/home/fairy/.gradle/caches/modules-2/files-2.1/org.lwjgl/lwjgl-glfw/3.3.3/a03684c5e4b1b1dbbe0d29dbbdc27b985b6840f2/lwjgl-glfw-3.3.3-natives-linux.jar:/home/fairy/.gradle/caches/modules-2/files-2.1/org.lwjgl/lwjgl-jemalloc/3.3.3/b543467b7ff3c6920539a88ee602d34098628be5/lwjgl-jemalloc-3.3.3.jar:/home/fairy/.gradle/caches/modules-2/files-2.1/org.lwjgl/lwjgl-jemalloc/3.3.3/4f86728bf449b1dd61251c4e0ac01df1389cb51e/lwjgl-jemalloc-3.3.3-natives-linux.jar:/home/fairy/.gradle/caches/modules-2/files-2.1/org.lwjgl/lwjgl-openal/3.3.3/daada81ceb5fc0c291fbfdd4433cb8d9423577f2/lwjgl-openal-3.3.3.jar:/home/fairy/.gradle/caches/modules-2/files-2.1/org.lwjgl/lwjgl-openal/3.3.3/3037360cc4595079bea240af250b6d1a527e0905/lwjgl-openal-3.3.3-natives-linux.jar:/home/fairy/.gradle/caches/modules-2/files-2.1/org.lwjgl/lwjgl-opengl/3.3.3/2f6b0147078396a58979125a4c947664e98293a/lwjgl-opengl-3.3.3.jar:/home/fairy/.gradle/caches/modules-2/files-2.1/org.lwjgl/lwjgl-opengl/3.3.3/62c70a4b00ca5391882b0f4b787c1588d24f1c86/lwjgl-opengl-3.3.3-natives-linux.jar:/home/fairy/.gradle/caches/modules-2/files-2.1/org.lwjgl/lwjgl-stb/3.3.3/25dd6161988d7e65f71d5065c99902402ee32746/lwjgl-stb-3.3.3.jar:/home/fairy/.gradle/caches/modules-2/files-2.1/org.lwjgl/lwjgl-stb/3.3.3/fd1271ccd9d85eff2fa31f3fd543e02ccfaf5041/lwjgl-stb-3.3.3-natives-linux.jar:/home/fairy/.gradle/caches/modules-2/files-2.1/org.lwjgl/lwjgl-tinyfd/3.3.3/82d755ca94b102e9ca77283b9e2dc46d1b15fbe5/lwjgl-tinyfd-3.3.3.jar:/home/fairy/.gradle/caches/modules-2/files-2.1/org.lwjgl/lwjgl-tinyfd/3.3.3/d8d58daa0c3e5fd906fee96f5fddbcbc07cc308b/lwjgl-tinyfd-3.3.3-natives-linux.jar:/home/fairy/.gradle/caches/modules-2/files-2.1/org.lwjgl/lwjgl/3.3.3/29589b5f87ed335a6c7e7ee6a5775f81f97ecb84/lwjgl-3.3.3.jar:/home/fairy/.gradle/caches/modules-2/files-2.1/org.lwjgl/lwjgl/3.3.3/1713758e3660ba66e1e954396fd18126038b33c0/lwjgl-3.3.3-natives-linux.jar:/home/fairy/.gradle/caches/modules-2/files-2.1/org.lz4/lz4-java/1.8.0/4b986a99445e49ea5fbf5d149c4b63f6ed6c6780/lz4-java-1.8.0.jar:/home/fairy/.gradle/caches/modules-2/files-2.1/org.slf4j/slf4j-api/2.0.9/7cf2726fdcfbc8610f9a71fb3ed639871f315340/slf4j-api-2.0.9.jar:/home/fairy/.gradle/caches/modules-2/files-2.1/com.google.code.findbugs/jsr305/3.0.2/25ea2e8b0c338a877313bd4672d3fe056ea78f0d/jsr305-3.0.2.jar:/home/fairy/.gradle/caches/modules-2/files-2.1/org.jetbrains/annotations/24.1.0/7af6a669488450c4a07c2c3254e2151df42d7d04/annotations-24.1.0.jar:/home/fairy/.gradle/caches/modules-2/files-2.1/com.google.guava/listenablefuture/9999.0-empty-to-avoid-conflict-with-guava/b421526c5f297295adef1c886e5246c39d4ac629/listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar:/home/fairy/.gradle/caches/modules-2/files-2.1/org.checkerframework/checker-qual/3.33.0/de2b60b62da487644fc11f734e73c8b0b431238f/checker-qual-3.33.0.jar:/home/fairy/.gradle/caches/modules-2/files-2.1/com.google.errorprone/error_prone_annotations/2.18.0/89b684257096f548fa39a7df9fdaa409d4d4df91/error_prone_annotations-2.18.0.jar:/home/fairy/.gradle/caches/modules-2/files-2.1/org.ow2.asm/asm-util/9.5/64b5a1fc8c1b15ed2efd6a063e976bc8d3dc5ffe/asm-util-9.5.jar:/home/fairy/.gradle/caches/modules-2/files-2.1/org.ow2.asm/asm-analysis/9.5/490bacc77de7cbc0be1a30bb3471072d705be4a4/asm-analysis-9.5.jar:/home/fairy/.gradle/caches/modules-2/files-2.1/org.ow2.asm/asm-tree/9.5/fd33c8b6373abaa675be407082fdfda35021254a/asm-tree-9.5.jar:/home/fairy/.gradle/caches/modules-2/files-2.1/org.ow2.asm/asm/9.5/dc6ea1875f4d64fbc85e1691c95b96a3d8569c90/asm-9.5.jar:/home/fairy/.gradle/caches/modules-2/files-2.1/net.minecraftforge/srgutils/0.4.15/ca408b131759478f164e010fae0d73997e125fb5/srgutils-0.4.15.jar --in-format=archive --out-format=folder /home/fairy/projects/scp-mod/build/neoForm/neoFormJoined1.21.1-20240808.144430/steps/patchUserDev/outputs.jar /home/fairy/projects/scp-mod/build/neoForm/neoFormJoined1.21.1-20240808.144430/steps/transformSource/transformed
+Successfully started process 'command '/usr/lib/jvm/java-21-openjdk/bin/java''
+Failed to parse access transformer file /home/fairy/projects/scp-mod/build/tmp/.cache/expanded/zip_6eb9d2ad47cebffef58a7abb96d06297/ats/accesstransformer.cfg: /home/fairy/projects/scp-mod/build/tmp/.cache/expanded/zip_6eb9d2ad47cebffef58a7abb96d06297/ats/accesstransformer.cfg
+java.lang.RuntimeException: java.nio.file.NoSuchFileException: /home/fairy/projects/scp-mod/build/tmp/.cache/expanded/zip_6eb9d2ad47cebffef58a7abb96d06297/ats/accesstransformer.cfg
+	at net.neoforged.jst.accesstransformers.AccessTransformersTransformer.beforeRun(AccessTransformersTransformer.java:73)
+	at net.neoforged.jst.cli.SourceFileProcessor.process(SourceFileProcessor.java:59)
+	at net.neoforged.jst.cli.Main.call(Main.java:96)
+	at net.neoforged.jst.cli.Main.call(Main.java:22)
+	at picocli.CommandLine.executeUserObject(CommandLine.java:2045)
+	at picocli.CommandLine.access$1500(CommandLine.java:148)
+	at picocli.CommandLine$RunLast.executeUserObjectOfLastSubcommandWithSameParent(CommandLine.java:2465)
+	at picocli.CommandLine$RunLast.handle(CommandLine.java:2457)
+	at picocli.CommandLine$RunLast.handle(CommandLine.java:2419)
+	at picocli.CommandLine$AbstractParseResultHandler.execute(CommandLine.java:2277)
+	at picocli.CommandLine$RunLast.execute(CommandLine.java:2421)
+	at picocli.CommandLine.execute(CommandLine.java:2174)
+	at net.neoforged.jst.cli.Main.innerMain(Main.java:71)
+	at net.neoforged.jst.cli.Main.main(Main.java:57)
+Caused by: java.nio.file.NoSuchFileException: /home/fairy/projects/scp-mod/build/tmp/.cache/expanded/zip_6eb9d2ad47cebffef58a7abb96d06297/ats/accesstransformer.cfg
+	at java.base/sun.nio.fs.UnixException.translateToIOException(UnixException.java:92)
+	at java.base/sun.nio.fs.UnixException.rethrowAsIOException(UnixException.java:106)
+	at java.base/sun.nio.fs.UnixException.rethrowAsIOException(UnixException.java:111)
+	at java.base/sun.nio.fs.UnixFileSystemProvider.newByteChannel(UnixFileSystemProvider.java:261)
+	at java.base/java.nio.file.Files.newByteChannel(Files.java:380)
+	at java.base/java.nio.file.Files.newByteChannel(Files.java:432)
+	at java.base/java.nio.file.spi.FileSystemProvider.newInputStream(FileSystemProvider.java:420)
+	at java.base/java.nio.file.Files.newInputStream(Files.java:160)
+	at java.base/java.nio.file.Files.newBufferedReader(Files.java:2910)
+	at java.base/java.nio.file.Files.newBufferedReader(Files.java:2943)
+	at net.neoforged.accesstransformer.parser.AccessTransformerFiles.loadFromPath(AccessTransformerFiles.java:34)
+	at net.neoforged.jst.accesstransformers.AccessTransformersTransformer.beforeRun(AccessTransformersTransformer.java:55)
+	... 13 more
+
+See the complete report at file:///home/fairy/projects/scp-mod/build/reports/configuration-cache/4d3o3bla0vvhbtdpens3p4ce2/3z5m87jisv6velo3vi23lhzlr/configuration-cache-report.html
+
+[Incubating] Problems report is available at: file:///home/fairy/projects/scp-mod/build/reports/problems/problems-report.html
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':neoFormTransformSource'.
+> Failed to execute stage: Default[outputs=[OutputEntry[output=/home/fairy/projects/scp-mod/build/neoForm/neoFormJoined1.21.1-20240808.144430/steps/transformSource/transformed, isDirectory=true, createsDirectory=false, mergesDirectory=false], OutputEntry[output=/home/fairy/projects/scp-mod/build/neoForm/neoFormJoined1.21.1-20240808.144430/steps/transformSource/stubs.jar, isDirectory=false, createsDirectory=false, mergesDirectory=false]], execute=net.neoforged.gradle.common.runtime.tasks.JavaSourceTransformer$$Lambda/0x00007f1084f20d48@323da07b]
+
+* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --debug option to get more log output.
+> Run with --scan to generate a Build Scan (powered by Develocity).
+> Get more help at https://help.gradle.org.
+
+Deprecated Gradle features were used in this build, making it incompatible with Gradle 10.
+
+You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
+
+For more on this, please refer to https://docs.gradle.org/9.2.1/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
+
+BUILD FAILED in 7s
+20 actionable tasks: 3 executed, 10 from cache, 7 up-to-date
+Configuration cache entry stored.

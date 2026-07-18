@@ -1,0 +1,4 @@
+{
+  "parent": "block/cube_all",
+  "textures": { "all": "scpml:item/scp_500_pill_bottle" }
+}

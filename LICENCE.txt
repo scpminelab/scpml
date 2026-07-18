@@ -1,0 +1,15 @@
+This project is based on the SCP Foundation (https://scpwiki.com)
+and is licensed under the Creative Commons Attribution-ShareAlike
+3.0 Unported (CC BY-SA 3.0).
+
+SCP Foundation content © its respective authors.
+Original SCP content is available at https://scpwiki.com.
+
+This project is licensed under the Creative Commons
+Attribution-ShareAlike 3.0 Unported License:
+https://creativecommons.org/licenses/by-sa/3.0/
+
+Copyright (c) 2026 SCPML Contributors
+
+Unless otherwise noted, original code written for this project is also
+licensed under CC BY-SA 3.0 to comply with the ShareAlike requirements.
