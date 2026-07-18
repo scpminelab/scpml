@@ -13,5 +13,6 @@ public class ModBlocks {
     public static final DeferredBlock<PillBottleBlock> PILL_BOTTLE_BLOCK = BLOCKS.register("scp_500_pill_bottle",
         () -> new PillBottleBlock(BlockBehaviour.Properties.of()
             .mapColor(MapColor.WOOD)
-            .strength(0.5f)));
+            .strength(0.5f)
+            .noOcclusion()));
 }
